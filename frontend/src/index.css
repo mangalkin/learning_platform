@@ -1,0 +1,46 @@
+/* Скидання базових налаштувань браузера */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden; /* Забороняє горизонтальний скрол */
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background-color: #f8f9fa;
+  color: #213547;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Прибираємо стандартні обведення для посилань */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ✨ Бронебійний адаптив для меню */
+.desktop-menu {
+  display: flex;
+}
+.mobile-burger {
+  display: none;
+}
+
+/* Якщо екран менший за 992px (телефони та планшети) */
+@media (max-width: 992px) {
+  .desktop-menu {
+    display: none !important; /* Жорстко ховаємо ПК-меню */
+  }
+  .mobile-burger {
+    display: flex !important; /* Жорстко показуємо Бургер */
+  }
+}
